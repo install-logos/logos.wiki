@@ -9,6 +9,7 @@ Some of these features have yet to be implemented, as we are currently on releas
 ### Wiki Contents:
 * [riceDB](https://github.com/install-logos/riceDB/wiki/Home), lo/g/os' riced configuration file manager
 * [Downloading](https://github.com/install-logos/logos/wiki/Download-lo-g-os)
+* [Frequently Asked Questions](https://github.com/install-logos/logos/wiki/FAQ)
 
 ***
 
