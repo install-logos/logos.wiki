@@ -5,5 +5,5 @@ Many other /g/ OS's failed to set themselves apart from other distros, in that t
 That said, the best way to make this a distro that will last, is to help out. Look around and see if there is a place that you can contribute, or ask on a chat thread.
 * **Is'nt this a Joke?**
 Well, it was a joke on the 4chan board, that is why we have a logo and a name before we have that much else. But now we have serious developers working on making this something that might legitimately be useful.
-*** Where do I go for support?**
+* *** Where do I go for support?**
 Currently, there is not a dedicated IRC or other place. I suggest that you post on the current [4chan thread](http://boards.4chan.org/g/catalog) until we get something better going.
