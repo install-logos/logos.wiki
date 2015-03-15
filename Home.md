@@ -4,4 +4,12 @@ Lo/g/os is an Arch Linux derived operating system developed by 4chan's /g/ board
 
 Some of these features have yet to be implemented, as we are currently on release 0.3, but they are in development.
 
+***
+
+### Wiki Contents:
+* [riceDB](https://github.com/install-logos/riceDB/wiki/Home)
+* [Downloading](https://github.com/install-logos/logos/wiki/Download-lo-g-os)
+
+***
+
 
